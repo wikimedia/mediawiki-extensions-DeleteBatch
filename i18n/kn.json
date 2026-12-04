@@ -1,8 +1,10 @@
 {
 	"@metadata": {
 		"authors": [
-			"Nayvik"
+			"Nayvik",
+			"Srf123"
 		]
 	},
+	"deletebatch-or": "<strong>ಅಥವಾ</strong>",
 	"deletebatch-delete": "ಅಳಿಸು"
 }
