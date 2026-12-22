@@ -1,0 +1,35 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"deletebatch": "صفحیاں دا بیچ مٹاؤ",
+	"deletebatch-desc": "[[Special:DeleteBatch|صفحیاں دا بیچ مٹاؤ]]",
+	"deletebatch-help": "صفحیاں دا بیچ مٹاؤ۔ تساں ہک مٹاوݨ کر سڳدے وے، یا فائل وچ درج صفحے مٹا سڳدے وے۔ ورتن آلا چُݨو جیڑھا مٹاوݨ لاگاں وچ ݙکھایا ویسی۔ اپ لوڈ تھیاں فائلاں وچ صفحہ ناں تے اختیاری وجہ ہووݨی چاہیدی ہے، \"|\" نال وکھ کیتی ڳئی۔",
+	"deletebatch-caption": "صفحہ لسٹ:",
+	"deletebatch-default-reason": "طے شدہ مٹاوݨ وجہ:",
+	"deletebatch-extensionname": "بیچ مٹاؤ",
+	"deletebatch-title": "بیچ مٹاؤ",
+	"deletebatch-link-back": "خاص صفحے تے واپس ونڄو",
+	"deletebatch-as": "سکرپٹ ایں طور چلاؤ:",
+	"deletebatch-both-modes": "مہربانی کر تے ہک مخصوص صفحہ یا ݙتی ڳئی صفحیاں دی لسٹ چُݨو۔",
+	"deletebatch-or": "<strong>یا</strong>",
+	"deletebatch-delete": "مٹاؤ",
+	"deletebatch-page": "مٹائے ونڄݨ آلے صفحے:",
+	"deletebatch-processing-from-file": "فائل وچ درج صفحے مٹیندے",
+	"deletebatch-processing-from-form": "فارم وچ درج صفحے مٹیندے",
+	"deletebatch-omitting-nonexistent": "غیر موجود صفحہ $1 چھوڑیندے۔",
+	"deletebatch-omitting-invalid": "غلط صفحہ $1 چھوڑیندے۔",
+	"deletebatch-file-bad-format": "فائل سادہ متن ہووݨی چاہیدی ہے۔",
+	"deletebatch-file-missing": "ݙتی ڳئی فائل پڑھݨ دے قابل کائنی۔",
+	"deletebatch-select-script": "Delete page script",
+	"deletebatch-select-yourself": "تساں",
+	"deletebatch-no-page": "مہربانی کر تے مٹاوݨ کیتے گھٹ توں گھٹ ہک صفحہ ݙسو یا صفحہ لسٹ آلی فائل چُݨو۔",
+	"deletebatch-system-username": "Delete page script",
+	"action-deletebatch": "صفحے بیچ مٹاؤ",
+	"right-deletebatch": "صفحے وݙی ڳنتری وچ مٹاوو",
+	"action-deletebatch-spoof": "\"Delete page script\" دے طور تے صفحے بیچ مٹاؤ",
+	"right-deletebatch-spoof": "\"Delete page script\" دے طور تے صفحے وݙی ڳنتری وچ مٹاوو",
+	"deletebatch-deleting-file-only": "فائل وضاحت صفحہ $1 موجود کائنی؛ صرف اصل فائل مٹیندی ہے۔ ایہ کارروائی لاگ کائنی تھیسی۔"
+}
